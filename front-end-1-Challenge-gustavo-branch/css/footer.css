@@ -1,0 +1,47 @@
+.footer {
+  background: linear-gradient(rgb(68, 68, 68), black);
+  color: #fff;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+  padding-left: 5px;
+}
+
+.footer__main{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    gap: 48px;
+    padding: 2px ;
+}
+
+.footer__group-name{
+    font-size: 6rem;
+    font-weight: 900;
+}
+
+.footer__group-sub{
+    color: #898989;
+    font-size: 2rem;
+    font-weight: 400
+}
+
+.footer__group-descricao{
+    font-size: 1.6rem;
+    font-weight: 300;
+}
+
+.footer_li {
+    text-decoration: underline;
+}
+
+
+.link {
+  font-size: large;
+}
+
+
+.footer_nav {
+    
+}

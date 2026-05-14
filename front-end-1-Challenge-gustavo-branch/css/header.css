@@ -1,0 +1,34 @@
+.header__container{
+    z-index: 99999;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    color: #fff;
+    background: linear-gradient(to bottom, rgb(53, 53, 53), black);
+    padding: 0 2rem;
+}
+
+.header__title{
+    font-size: 2.8rem;
+    margin: 2rem;
+    font-weight: 1000;
+}
+
+.header__nav{
+
+}
+
+.header__ul {
+    display: flex; 
+    gap: 7rem;          
+    list-style: none;
+    justify-content: center;
+    font-weight: 300;
+    margin-right: 2rem;
+}
+
+._marcado{
+    border-bottom: 1px solid #ffffff;
+}
